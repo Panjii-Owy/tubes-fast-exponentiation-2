@@ -42,7 +42,7 @@ Tekan Cmd+Shift+B di VS Code untuk menjalankannya.
 
 ## Tautan pengumpulan
 
-- Source code: (isi link repo GitHub ini)
-- Aplikasi online: (isi link GitHub Pages)
+- Source code: (https://github.com/Panjii-Owy/tubes-fast-exponentiation-2)
+- Aplikasi online: (https://panjii-owy.github.io/tubes-fast-exponentiation-2/)
 - Laporan: dikumpulkan lewat LMS
-- Video presentasi: (isi link)
+- Video presentasi: (menyusul)
