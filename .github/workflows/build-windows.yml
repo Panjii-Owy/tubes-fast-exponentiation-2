@@ -1,0 +1,47 @@
+# Membuat tubes.exe (Windows) otomatis di GitHub, jadi tidak perlu Windows / cross-compile di Mac.
+# Jalan otomatis tiap push ke main, atau manual lewat tab Actions > "Build Windows exe" > Run workflow.
+# Kalau kamu membuat tag (mis. v1.0), .exe juga dipasang di halaman Releases.
+name: Build Windows exe
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: msys2 {0}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: msys2/setup-msys2@v2
+        with:
+          msystem: MINGW64
+          update: false
+          install: mingw-w64-x86_64-gcc
+
+      - name: Compile
+        run: |
+          mkdir -p build
+          g++ -std=c++17 -O2 -static src/main.cpp -o build/tubes.exe
+
+      - name: Uji cepat dengan data contoh
+        run: ./build/tubes.exe --data tests/sample --out build/hasil_uji --no-bench
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tubes-windows
+          path: build/tubes.exe
+
+      - name: Pasang di Releases (hanya untuk tag)
+        if: startsWith(github.ref, 'refs/tags/')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: build/tubes.exe

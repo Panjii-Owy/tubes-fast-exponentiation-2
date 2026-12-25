@@ -1,0 +1,21 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Jalankan semua (uji + hitung + grafik)",
+      "type": "shell",
+      "command": "bash jalankan.sh",
+      "group": { "kind": "build", "isDefault": true },
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    },
+    {
+      "label": "Jalankan dengan data contoh (demo)",
+      "type": "shell",
+      "command": "bash jalankan.sh tests/sample",
+      "group": "build",
+      "presentation": { "reveal": "always", "panel": "dedicated" },
+      "problemMatcher": []
+    }
+  ]
+}

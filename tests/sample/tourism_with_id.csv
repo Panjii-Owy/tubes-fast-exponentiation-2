@@ -1,0 +1,38 @@
+Place_Id,Place_Name,Description,Category,City,Price,Rating,Time_Minutes,Coordinate,Lat,Long,Unnamed: 11,Unnamed: 12
+1,Destinasi Contoh 1,"Tempat wisata contoh nomor 1, buatan untuk uji parser.",Cagar Alam,Bandung,25000,4.4,60,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+2,Destinasi Contoh 2,"Tempat wisata contoh nomor 2, buatan untuk uji parser.",Pusat Perbelanjaan,Jakarta,10000,4.3,120,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+3,Destinasi Contoh 3,"Tempat wisata contoh nomor 3, buatan untuk uji parser.",Budaya,Jakarta,0,4.1,60,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+4,Destinasi Contoh 4,"Tempat wisata contoh nomor 4, buatan untuk uji parser.
+Baris kedua dalam deskripsi dengan ""tanda kutip"" dan koma, di sini.",Budaya,Jakarta,25000,3.6,120,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+5,Destinasi Contoh 5,"Tempat wisata contoh nomor 5, buatan untuk uji parser.",Taman Hiburan,Bandung,0,4.3,90,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+6,Destinasi Contoh 6,"Tempat wisata contoh nomor 6, buatan untuk uji parser.",Taman Hiburan,Bandung,0,4.3,60,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+7,Destinasi Contoh 7,"Tempat wisata contoh nomor 7, buatan untuk uji parser.",Cagar Alam,Semarang,5000,4.3,120,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+8,Destinasi Contoh 8,"Tempat wisata contoh nomor 8, buatan untuk uji parser.
+Baris kedua dalam deskripsi dengan ""tanda kutip"" dan koma, di sini.",Cagar Alam,Surabaya,5000,3.6,120,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+9,Destinasi Contoh 9,"Tempat wisata contoh nomor 9, buatan untuk uji parser.",Tempat Ibadah,Bandung,10000,3.6,120,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+10,Destinasi Contoh 10,"Tempat wisata contoh nomor 10, buatan untuk uji parser.",Taman Hiburan,Surabaya,0,4.4,90,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+11,Destinasi Contoh 11,"Tempat wisata contoh nomor 11, buatan untuk uji parser.",Tempat Ibadah,Surabaya,25000,4.6,90,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+12,Destinasi Contoh 12,"Tempat wisata contoh nomor 12, buatan untuk uji parser.
+Baris kedua dalam deskripsi dengan ""tanda kutip"" dan koma, di sini.",Pusat Perbelanjaan,Semarang,10000,3.9,60,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+13,Destinasi Contoh 13,"Tempat wisata contoh nomor 13, buatan untuk uji parser.",Tempat Ibadah,Bandung,0,4.3,120,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+14,Destinasi Contoh 14,"Tempat wisata contoh nomor 14, buatan untuk uji parser.",Bahari,Yogyakarta,25000,3.9,60,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+15,Destinasi Contoh 15,"Tempat wisata contoh nomor 15, buatan untuk uji parser.",Taman Hiburan,Surabaya,25000,3.7,90,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+16,Destinasi Contoh 16,"Tempat wisata contoh nomor 16, buatan untuk uji parser.
+Baris kedua dalam deskripsi dengan ""tanda kutip"" dan koma, di sini.",Budaya,Semarang,25000,3.6,120,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+17,Destinasi Contoh 17,"Tempat wisata contoh nomor 17, buatan untuk uji parser.",Taman Hiburan,Surabaya,10000,4.0,90,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+18,Destinasi Contoh 18,"Tempat wisata contoh nomor 18, buatan untuk uji parser.",Pusat Perbelanjaan,Semarang,25000,3.6,60,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+19,Destinasi Contoh 19,"Tempat wisata contoh nomor 19, buatan untuk uji parser.",Cagar Alam,Semarang,0,3.6,120,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+20,Destinasi Contoh 20,"Tempat wisata contoh nomor 20, buatan untuk uji parser.
+Baris kedua dalam deskripsi dengan ""tanda kutip"" dan koma, di sini.",Cagar Alam,Surabaya,25000,3.9,90,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+21,Destinasi Contoh 21,"Tempat wisata contoh nomor 21, buatan untuk uji parser.",Tempat Ibadah,Yogyakarta,0,4.8,90,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+22,Destinasi Contoh 22,"Tempat wisata contoh nomor 22, buatan untuk uji parser.",Budaya,Surabaya,0,4.2,60,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+23,Destinasi Contoh 23,"Tempat wisata contoh nomor 23, buatan untuk uji parser.",Cagar Alam,Bandung,5000,4.1,90,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+24,Destinasi Contoh 24,"Tempat wisata contoh nomor 24, buatan untuk uji parser.
+Baris kedua dalam deskripsi dengan ""tanda kutip"" dan koma, di sini.",Taman Hiburan,Bandung,25000,4.1,90,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+25,Destinasi Contoh 25,"Tempat wisata contoh nomor 25, buatan untuk uji parser.",Budaya,Semarang,10000,4.5,90,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+26,Destinasi Contoh 26,"Tempat wisata contoh nomor 26, buatan untuk uji parser.",Tempat Ibadah,Semarang,5000,3.7,60,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+27,Destinasi Contoh 27,"Tempat wisata contoh nomor 27, buatan untuk uji parser.",Budaya,Bandung,5000,3.5,120,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+28,Destinasi Contoh 28,"Tempat wisata contoh nomor 28, buatan untuk uji parser.
+Baris kedua dalam deskripsi dengan ""tanda kutip"" dan koma, di sini.",Budaya,Yogyakarta,10000,3.5,90,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+29,Destinasi Contoh 29,"Tempat wisata contoh nomor 29, buatan untuk uji parser.",Pusat Perbelanjaan,Yogyakarta,10000,4.8,120,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
+30,Destinasi Contoh 30,"Tempat wisata contoh nomor 30, buatan untuk uji parser.",Pusat Perbelanjaan,Surabaya,0,4.1,120,"{'lat': -6.2, 'lng': 106.8}",-6.2,106.8,,
